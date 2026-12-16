@@ -14,7 +14,7 @@ I help organisations build high-performing teams through talent strategy, workfo
 
 ## Currently exploring
 
-- Building a no-code AI sourcing agent with Flowise and Ollama, fed by LinkedIn Recruiter exports, to rank candidates against a job brief and draft outreach for human review
+- Building a no-code AI sourcing agent with Langflow and Ollama, fed by LinkedIn Recruiter exports, to rank candidates against a job brief and draft outreach for human review
 - Working towards my CHRP designation through HRPA
 - Practical ways AI can improve recruiter productivity without losing judgement, privacy, or candidate experience
 
